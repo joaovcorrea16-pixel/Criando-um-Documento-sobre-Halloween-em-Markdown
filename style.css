@@ -1,0 +1,96 @@
+body {
+    margin: 0;
+    font-family: 'Creepster', cursive, sans-serif;
+    background-color: #0d0d0d;
+    color: #f97316;
+}
+
+header {
+    background-color: #1a1a1a;
+    padding: 20px;
+    text-align: center;
+    font-size: 2em;
+    letter-spacing: 3px;
+    text-shadow: 2px 2px 5px black;
+}
+
+/* 🐸 SEÇÃO FLEXBOX FROGGY */
+.flexbox-section {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    background-color: #262626;
+    padding: 30px;
+    border-top: 2px solid #f97316;
+    border-bottom: 2px solid #f97316;
+    flex-wrap: wrap;
+}
+
+.flexbox-section img {
+    width: 220px;
+    border-radius: 10px;
+    box-shadow: 0 0 15px #f97316;
+}
+
+.flexbox-section .texto {
+    max-width: 500px;
+}
+
+.flexbox-section h2 {
+    color: #ff7518;
+    font-size: 2em;
+}
+
+.flexbox-section ul {
+    list-style: "🕷️ ";
+    color: #ffe0b2;
+}
+
+.flexbox-section p {
+    color: #ffe0b2;
+}
+
+/* 🌾 SEÇÃO GRID GARDEN */
+.grid-section {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    align-items: center;
+    gap: 30px;
+    background-color: #111;
+    padding: 30px;
+    border-top: 2px solid #f97316;
+    border-bottom: 2px solid #f97316;
+}
+
+.grid-section img {
+    width: 220px;
+    justify-self: center;
+    border-radius: 10px;
+    box-shadow: 0 0 15px #f97316;
+}
+
+.grid-section .texto {
+    max-width: 500px;
+}
+
+.grid-section h2 {
+    color: #ff7518;
+    font-size: 2em;
+}
+
+.grid-section ul {
+    list-style: "🕸️ ";
+    color: #ffe0b2;
+}
+
+.grid-section p {
+    color: #ffe0b2;
+}
+
+footer {
+    text-align: center;
+    padding: 15px;
+    background-color: #1a1a1a;
+    font-size: 0.9em;
+    color: #b3b3b3;
+}
